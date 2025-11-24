@@ -1,0 +1,39 @@
+<section id="testimonials" class="py-20">
+    <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center mb-16">
+            <p class="text-brand-400 font-semibold tracking-[0.3em] uppercase text-xs mb-4">
+                Testimonials
+            </p>
+            <h2 class="text-4xl md:text-5xl font-bold text-white mb-4">
+                What People Say
+            </h2>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-8">
+            @for (item of testimonials; track item.id) {
+            <div
+                class="bg-white dark:bg-surface-800 p-8 rounded-2xl border border-surface-200 dark:border-surface-700 relative hover:border-brand-400 dark:hover:border-brand-400 transition-all">
+                <svg class="absolute top-6 left-6 w-8 h-8 text-brand-500/20" fill="currentColor" viewBox="0 0 24 24">
+                    <path
+                        d="M14.017 21L14.017 18C14.017 16.8954 14.9124 16 16.017 16H19.017C19.5693 16 20.017 15.5523 20.017 15V9C20.017 8.44772 19.5693 8 19.017 8H15.017C14.4647 8 14.017 8.44772 14.017 9V11C14.017 11.5523 13.5693 12 13.017 12H12.017V5H22.017V15C22.017 18.3137 19.3307 21 16.017 21H14.017ZM5.0166 21L5.0166 18C5.0166 16.8954 5.91203 16 7.0166 16H10.0166C10.5689 16 11.0166 15.5523 11.0166 15V9C11.0166 8.44772 10.5689 8 10.0166 8H6.0166C5.46432 8 5.0166 8.44772 5.0166 9V11C5.0166 11.5523 4.56889 12 4.0166 12H3.0166V5H13.0166V15C13.0166 18.3137 10.3303 21 7.0166 21H5.0166Z" />
+                </svg>
+
+                <p class="text-surface-600 dark:text-surface-300 mb-8 pt-6 relative z-10 italic leading-relaxed">
+                    "{{ item.quote }}"
+                </p>
+
+                <div class="flex items-center mt-auto border-t border-surface-200 dark:border-surface-700 pt-6">
+                    <div
+                        class="w-10 h-10 rounded-full bg-gradient-to-r from-brand-500 to-accent-500 flex items-center justify-center text-white font-bold text-sm shadow-lg">
+                        {{ item.author.charAt(0) }}
+                    </div>
+                    <div class="ml-4">
+                        <h4 class="font-bold text-surface-900 dark:text-white text-sm">{{ item.author }}</h4>
+                        <p class="text-xs text-brand-400 font-medium">{{ item.title }}</p>
+                    </div>
+                </div>
+            </div>
+            }
+        </div>
+    </div>
+</section>

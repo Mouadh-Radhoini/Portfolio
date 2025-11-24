@@ -1,0 +1,87 @@
+<section id="contact" class="section-padding">
+    <div class="section-container">
+        <div class="text-center mb-16" appInView animationType="fade-up">
+            <p class="text-brand-400 font-semibold tracking-[0.3em] uppercase text-xs mb-4">
+                Get In Touch
+            </p>
+            <h2 class="text-4xl md:text-5xl font-bold text-white mb-4">
+                Let's Work Together
+            </h2>
+            <p class="text-surface-400 text-lg max-w-2xl mx-auto">
+                I'm currently available for freelance work and full-time positions. Let's create something amazing
+                together.
+            </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-12">
+            <div class="space-y-8" appInView animationType="fade-up">
+                <div>
+                    <h3 class="text-2xl font-bold text-white mb-4">Let's Connect</h3>
+                    <p class="text-surface-400 leading-relaxed mb-6">
+                        Whether you have a project in mind or just want to chat about web development and security, I'd
+                        love to hear from you.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="text-sm font-bold uppercase tracking-wider text-surface-400 mb-4">
+                        Connect with me
+                    </h4>
+                    <app-social-links></app-social-links>
+                </div>
+
+                <div class="glass-panel p-6 rounded-2xl border-brand-500/20">
+                    <div class="flex items-center space-x-3">
+                        <div class="p-3 bg-brand-500/10 rounded-xl">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                                stroke="currentColor" class="w-6 h-6 text-brand-400">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" />
+                            </svg>
+                        </div>
+                        <div>
+                            <p class="text-sm text-surface-400 mb-1">Email me at</p>
+                            <a href="mailto:hello@example.com"
+                                class="text-brand-400 hover:text-brand-300 font-medium transition-colors">
+                                hello@example.com
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div appInView animationType="fade-up" [staggerDelay]="100">
+                <form (ngSubmit)="onSubmit()" class="space-y-6 card-premium p-8">
+                    <div>
+                        <label for="name" class="block text-sm font-medium text-surface-300 mb-2">Name</label>
+                        <input type="text" id="name" [(ngModel)]="formData.name" name="name" required
+                            placeholder="John Doe" class="input-field">
+                    </div>
+
+                    <div>
+                        <label for="email" class="block text-sm font-medium text-surface-300 mb-2">Email</label>
+                        <input type="email" id="email" [(ngModel)]="formData.email" name="email" required
+                            placeholder="john@example.com" class="input-field">
+                    </div>
+
+                    <div>
+                        <label for="message" class="block text-sm font-medium text-surface-300 mb-2">Message</label>
+                        <textarea rows="5" id="message" [(ngModel)]="formData.message" name="message" required
+                            placeholder="Tell me about your project..." class="input-field resize-none"></textarea>
+                    </div>
+
+                    <button type="submit" class="w-full btn-primary group">
+                        <span class="flex items-center justify-center space-x-2">
+                            <span>Send Message</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                                stroke="currentColor" class="w-5 h-5 group-hover:translate-x-1 transition-transform">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M6 12L3.269 3.126A59.768 59.768 0 0121.485 12 59.77 59.77 0 013.27 20.876L5.999 12zm0 0h7.5" />
+                            </svg>
+                        </span>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>

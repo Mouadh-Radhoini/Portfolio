@@ -1,0 +1,68 @@
+<section id="projects" class="section-padding">
+    <div class="section-container">
+        <!-- Section Header -->
+        <div class="text-center mb-16" appInView animationType="fade-up">
+            <p class="text-brand-400 font-semibold tracking-[0.3em] uppercase text-xs mb-4">
+                My Work
+            </p>
+            <h2 class="text-4xl md:text-5xl font-bold text-white mb-4">
+                Featured Projects
+            </h2>
+            <p class="text-surface-400 text-lg max-w-2xl mx-auto">
+                A selection of projects showcasing my skills in full-stack development, security, and modern web
+                technologies.
+            </p>
+        </div>
+
+        <!-- Projects Grid -->
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div *ngFor="let project of projects; let i = index" appInView animationType="fade-up"
+                [staggerDelay]="i * 100" class="card-premium group cursor-pointer">
+
+                <!-- Image Placeholder -->
+                <div
+                    class="h-48 bg-gradient-to-br from-brand-500/10 to-accent-500/10 w-full relative overflow-hidden rounded-t-2xl">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-surface-900 via-surface-900/50 to-transparent opacity-60 group-hover:opacity-80 transition-opacity duration-300">
+                    </div>
+
+                    <!-- Hover Overlay -->
+                    <div
+                        class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        <a [href]="project.github" target="_blank"
+                            class="px-6 py-2 bg-white text-surface-900 rounded-full font-bold transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300 shadow-glow-primary">
+                            View Code
+                        </a>
+                    </div>
+
+                    <!-- Project Title Overlay -->
+                    <div class="absolute inset-0 flex items-center justify-center">
+                        <span class="text-surface-300 font-medium text-sm">{{ project.title }}</span>
+                    </div>
+                </div>
+
+                <!-- Card Content -->
+                <div class="p-6">
+                    <h3 class="text-xl font-bold mb-3 text-white group-hover:text-gradient transition-all duration-300">
+                        {{ project.title }}
+                    </h3>
+                    <p class="text-surface-400 text-sm mb-6 line-clamp-3 leading-relaxed">
+                        {{ project.description }}
+                    </p>
+
+                    <!-- Tech Stack Pills -->
+                    <div class="flex flex-wrap gap-2">
+                        <span *ngFor="let tech of project.tech" class="badge">
+                            {{ tech }}
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Bottom Border Glow on Hover -->
+                <div
+                    class="h-1 bg-gradient-to-r from-brand-500 to-accent-500 opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded-b-2xl">
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

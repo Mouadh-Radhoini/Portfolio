@@ -1,0 +1,53 @@
+:host {
+    display: block;
+}
+
+// Premium glowing caret
+.typing-caret {
+    display: inline-block;
+    width: 3px;
+    height: 1.2em;
+    margin-left: 6px;
+    border-radius: 999px;
+    background: linear-gradient(180deg, #38bdf8, #a855f7);
+    box-shadow:
+        0 0 8px rgba(56, 189, 248, 0.7),
+        0 0 14px rgba(168, 85, 247, 0.6);
+    animation: caret-blink 0.75s infinite;
+}
+
+@keyframes caret-blink {
+
+    0%,
+    40% {
+        opacity: 1;
+    }
+
+    40.01%,
+    100% {
+        opacity: 0;
+    }
+}
+
+// Ensure smooth text rendering
+h1,
+h2 {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+// Gradient text enhancement
+h2 {
+    letter-spacing: -0.02em;
+
+    // Ensure gradient is visible
+    span:first-child {
+        display: inline-block;
+    }
+}
+
+// Prevent layout shift during typing
+.min-h-\[2\.5rem\] {
+    display: flex;
+    align-items: center;
+}
