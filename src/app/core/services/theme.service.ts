@@ -1,4 +1,4 @@
-import { Injectable, signal, effect, PLATFORM_ID, Inject } from '@angular/core';
+import { Injectable, signal, computed, effect, PLATFORM_ID, Inject } from '@angular/core';
 import { isPlatformBrowser } from '@angular/common';
 
 @Injectable({
@@ -6,6 +6,7 @@ import { isPlatformBrowser } from '@angular/common';
 })
 export class ThemeService {
     isDarkTheme = signal<boolean>(true); // Default to dark
+    currentTheme = computed(() => this.isDarkTheme() ? 'dark' : 'light');
 
     constructor(@Inject(PLATFORM_ID) private platformId: Object) {
         if (isPlatformBrowser(this.platformId)) {

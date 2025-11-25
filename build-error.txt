@@ -1,0 +1,76 @@
+﻿
+> angular-portfolio@0.0.0 build
+> ng build
+
+[33mÔØ»[39m Building...
+[32mÔ£ö[39m Building...
+[35mBrowser bundles[39m     
+[1mInitial chunk files[22m [2m | [22m[1mNames[22m           [2m | [22m [1mRaw size[22m[2m | [22m[1mEstimated transfer size[22m
+[32mmain-ETESTZCE.js[39m    [2m | [22m[2mmain[22m            [2m | [22m  [36m1.03 MB[39m[2m | [22m              [36m250.09 kB[39m
+[32mstyles-4S7AVVCU.css[39m [2m | [22m[2mstyles[22m          [2m | [22m [36m35.61 kB[39m[2m | [22m                [36m5.52 kB[39m
+
+[1m [22m                   [2m | [22m[1mInitial total[22m   [2m | [22m  [1m[91m1.07 MB[39m[22m[2m | [22m              [1m255.61 kB[22m
+
+
+[35mServer bundles[39m      
+[1mInitial chunk files[22m [2m | [22m[1mNames[22m           [2m | [22m [1mRaw size[22m
+[32mmain.server.mjs[39m     [2m | [22m[2mmain.server[22m     [2m | [22m  [36m1.48 MB[39m[2m | [22m                       
+[32mserver.mjs[39m          [2m | [22m[2mserver[22m          [2m | [22m  [36m1.30 MB[39m[2m | [22m                       
+[32mpolyfills.server.mjs[39m[2m | [22m[2mpolyfills.server[22m[2m | [22m[36m233.48 kB[39m[2m | [22m                       
+[32mchunk-L2MVFUKD.mjs[39m  [2m | [22m[2m-[22m               [2m | [22m  [36m1.32 kB[39m[2m | [22m                       
+[32mchunk-T55IDOPT.mjs[39m  [2m | [22m[2m-[22m               [2m | [22m[36m976 bytes[39m[2m | [22m                       
+
+[1mLazy chunk files[22m    [2m | [22m[1mNames[22m           [2m | [22m [1mRaw size[22m
+[32mchunk-HKQTHSU5.mjs[39m  [2m | [22m[2mxhr2[22m            [2m | [22m [36m12.15 kB[39m[2m | [22m                       
+[32mchunk-QN7HHIJH.mjs[39m  [2m | [22m[2mxhr2[22m            [2m | [22m [36m12.08 kB[39m[2m | [22m                       
+
+[35mPrerendered 1 static route.[39m
+Application bundle generation failed. [24.188 seconds] - 2025-11-24T21:33:48.540Z
+
+node.exe : [1m[33m[33mÔû▓ 
+[43;33m[[43;30mWARNING[43;33m][0m 
+[1mDeprecation[0m [1m[35m[plugin 
+angular-sass][0m
+At C:\Program Files\nodejs\npm.ps1:29 char:3
++   & $NODE_EXE $NPM_CLI_JS $args
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([1 
+   m[33m[33mÔ...gular-sass][0m:String) [], R  
+  emoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+    src/styles.scss:1:8:
+[37m      1 Ôöé @import 
+[32m[37m'./styles/design-tokens.scss';
+        ÔòÁ         [32m^[0m
+
+
+  Sass @import rules are deprecated and will be 
+removed in Dart Sass 3.0.0.
+  
+  More info and automated migrator: 
+[4mhttps://sass-lang.com/d/import[0m
+
+  The plugin "angular-sass" was triggered by 
+this import
+
+    angular:styles/global:styles:1:8:
+[37m      1 Ôöé @import 
+[32m'src/styles.scss'[37m;
+        ÔòÁ         [32m~~~~~~~~~~~~~~~~~[0m
+
+
+[33mÔû▓ [43;33m[[43;30mWARNING[43;33m][0m 
+[1mbundle initial exceeded maximum budget. 
+Budget 500.00 kB was not met by 568.98 kB with a 
+total of 1.07 MB.[0m
+
+[39m[22m
+[1m[31m[31mX 
+[41;31m[[41;97mERROR[41;31m][0m [1mbundle 
+initial exceeded maximum budget. Budget 1.00 MB 
+was not met by 68.98 kB with a total of 1.07 
+MB.[0m
+
+[39m[22m

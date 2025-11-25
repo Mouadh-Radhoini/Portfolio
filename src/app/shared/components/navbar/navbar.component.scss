@@ -1,3 +1,16 @@
+// Navbar styles are mostly handled by Tailwind utility classes in the template.
+// This file can be used for specific overrides if needed.
+
 :host {
     display: block;
+}
+
+// Add any specific light/dark mode overrides here if Tailwind utilities aren't enough
+.text-gradient {
+    @apply bg-clip-text text-transparent;
+    background-image: linear-gradient(to right, var(--primary-light), var(--secondary-light));
+
+    :host-context(.dark) & {
+        background-image: linear-gradient(to right, theme('colors.brand.400'), theme('colors.accent.400'), theme('colors.fuchsia.400'));
+    }
 }
